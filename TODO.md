@@ -37,7 +37,7 @@ Based on the above, adding the qBraid target will likely require adding/modifyin
 * `targettests/qbraid/load_value.cpp`
 * `targettests/qbraid/sudoku_2x2-1.cpp`
 * `targettests/qbraid/sudoku_2x2-bit_names.cpp`
-* `targettests/qbraid/sudoku_2x2-reg_name.cpp
+* `targettests/qbraid/sudoku_2x2-reg_name.cpp`
 * `targettests/qbraid/sudoku_2x2.cpp`
 * `targettests/qbraid/swap_gate.cpp`
 * `targettests/qbraid/test-int8_t.cpp`
