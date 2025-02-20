@@ -46,6 +46,6 @@ Based on the above, adding the qBraid target will likely require adding/modifyin
 * `unittests/backends/qbraid/CMakeLists.txt`
 * `unittests/backends/qbraid/QbraidStartServerAndTest.sh.in`
 * `unittests/backends/qbraid/QbraidTester.cpp`
-* `utils/mock_qpu/qbraid/init.py`
+* `utils/mock_qpu/qbraid/__init__.py`
 
 *Note*: This list may be incomplete
